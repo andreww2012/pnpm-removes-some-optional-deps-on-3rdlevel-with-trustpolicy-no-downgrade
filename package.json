@@ -9,6 +9,7 @@
   "scripts": {},
   "packageManager": "pnpm@10.22.0",
   "devDependencies": {
+    "eslint-plugin-fast-import": "1.5.3"
   },
   "engines": {
     "node": "^22.18.0 || >=24"
