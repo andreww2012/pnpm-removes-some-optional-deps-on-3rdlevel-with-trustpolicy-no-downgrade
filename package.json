@@ -1,0 +1,14 @@
+{
+  "name": "pnpm-randomly-removes-optional-deps",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "author": "andreww2012",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {},
+  "packageManager": "pnpm@10.20.0",
+  "engines": {
+    "node": "^22.18.0 || >=24"
+  }
+}
